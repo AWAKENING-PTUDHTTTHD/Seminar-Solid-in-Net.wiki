@@ -9,15 +9,15 @@
 
 * Ý nghĩa mỗi nguyên tắc:
 
-➤ Một class chỉ nên đảm nhận 1 trách nhiệm
+  ➤ Một class chỉ nên đảm nhận 1 trách nhiệm
 
-➤ Khuyến khích mở rộng nhưng tránh việc chỉnh sửa
+  ➤ Khuyến khích mở rộng nhưng tránh việc chỉnh sửa
 
-➤ Class con không nên phá vỡ các định nghĩa và hành vi của class cha
+  ➤ Class con không nên phá vỡ các định nghĩa và hành vi của class cha
 
-➤ Bất cứ 1 client nào cũng không nên triển khai 1 interface không phù hợp với nó
+  ➤ Bất cứ 1 client nào cũng không nên triển khai 1 interface không phù hợp với nó
 
-➤ Không nên viết code gắn chặt với nhau (không nên viết một class phụ thuộc vào class khác, nên viết một class ít phụ thuộc nhất có thể)
+  ➤ Không nên viết code gắn chặt với nhau (không nên viết một class phụ thuộc vào class khác, nên viết một class ít phụ thuộc nhất có thể)
 
 `Có 3 loại DI để giảm sự phụ thuộc: contructor injection, property injection, method injection`
 * Qua đó, ta thấy S.O.L.I.D giúp cấu trúc phần mềm được tốt hơn, cụ thể là giúp viết code độc lập, giảm sự phụ thuộc giữa các module, giúp nâng cao hiệu quả trong việc bảo trì, tránh nhiều rủi ro hơn. 
