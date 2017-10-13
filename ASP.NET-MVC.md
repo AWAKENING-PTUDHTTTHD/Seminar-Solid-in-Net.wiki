@@ -13,7 +13,7 @@ Mô tả mô hình thiết kế MVC: ![mvc](https://github.com/AWAKENING-PTUDHTT
 
 Khi sử dụng mô hình này, yêu cầu người dùng sẽ được chuyển đến (routed) một Controller, Controller này có trách nhiệm làm việc với Model để thực hiện các hành động của người dùng và có thể lấy kết quả của các câu truy vấn. Controller sẽ chọn View tương ứng để hiển thị cho người dùng, và cung cấp cho cho nó với bất kỳ dữ liệu của Model mà nó đòi hỏi.
 
-Lợi ích khi xây dựng ứng dụng web dựa trên mô hình MVC
+### Lợi ích khi xây dựng ứng dụng web dựa trên mô hình MVC
 
 Nền tảng ASP.NET MVC mang lại những lợi ích sau:
 
